@@ -272,7 +272,7 @@ Track_Temp_C              ███████░░░░░░░░░░░
 <a id="about-the-author"></a>
 ## 👤 About the Author
 
-**Name:** Rudranil Dutta<br/>
+**Name:** Akash Roy<br/>
 **Program:** BBA (General)<br/>
 **Institution:** Bhawanipur Global Campus
 
