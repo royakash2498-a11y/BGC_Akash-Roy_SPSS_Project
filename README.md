@@ -246,22 +246,29 @@ Track_Temp_C              ███████░░░░░░░░░░░
 ## 📁 Repository Structure
 
 ```text
+F1-Data-Analysis/
+│
 ├── asset/
-│   ├── png 1.png
-│   ├── png 2.png
-│   └── temp.txt
+│   ├── pic.txt
+│   ├── png_1.png
+│   └── png_2.png
+│
 ├── dataset/
-│   ├── F1_Data_11000_Mixed_9566_Unknown.csv
-│   ├── F1_Data_19000_Mixed_9566_Unknown.csv
-│   └── temp.txt
+│   ├── raw/
+│   │   ├── F1_Data_11000_Mixed_9566_...
+│   │   └── F1_Data_19000_Mixed_9566_...
+│   │
+│   └── processed/
+│       └── tp.txt
+│
+├── documentation/
+│   ├── F1_Problem_Statement.pdf
+│   └── F1_Step_by_Step_Documentation.pdf
+│
 ├── output/
-│   ├── F1_excel_output.xlsx
-│   └── F1_outout..txt
-├── F1_Problem_Statement.pdf
-├── F1_Stream.str
-├── F1_process documentation.pdf
-└── README.md
-
+│   └── F1_excel_output.xlsx
+│
+├── README.md
 
 ```
 
